@@ -1,5 +1,5 @@
 # Awesome programming languages
-The list of **981** programming languages that you might be interested in.
+The list of **983** programming languages that you might be interested in.
 If you like exploring programming languages, or you are making your own programming language,
 then it's place for you. Here you can find interesting programming languages that are not well known or promote your own programming language. Also, it's the place to look for a new ideas and inspiration. Feel free to make a contribution.
 
@@ -989,7 +989,7 @@ The script has the following characteristics:
 - [OxygenBasic](https://github.com/Charles-Pegge/OxygenBasic) - BASIC compiler. Run programs directly, or compile to 32/64 bit binary. Supports C headers and assembly code. Supports Unicode source scripts.
 - [Oz](https://github.com/mozart/mozart2) - Oz is a multiparadigm programming language, developed in the Programming Systems Lab at Université catholique de Louvain, for programming language education. It has a canonical textbook: Concepts, Techniques, and Models of Computer Programming.
 <a name="P"></a>
-# P (52):
+# P (53):
 - [P](https://github.com/p-org/P) - A state machine based programming language for formally modeling and specifying complex distributed systems.
 - [PAIP](https://sourceforge.net/projects/paip/) - PAIP (pipe) is a universal filter application. It uses plugins to transmit and convert data. They can be nested, so the inner structures can become quite complex (non-linear). The command-line interface is similar to a programming language and very easy.
 - [Parable](http://forthworks.com:8800/parable) - Parable is a small language, built over a compact byte coded virtual machine. The language uses a concatenative model with a strictly reverse polish notation, type awareness, and garbage collection. 
@@ -997,6 +997,7 @@ The syntax draws from earlier work on Toka and Retro, making extensive use of an
 - [Pascal Script](https://github.com/remobjects/pascalscript) - Pascal Script is an Object Pascal/Delphi/Lazarus-compatible interpreter with bytecode compiler that delivers a scripting environment for application programs.
 - [PascalABCNet](https://github.com/pascalabcnet/pascalabcnet) - PascalABC.NET is the new generation Pascal programming language that combines simplicity of classic Pascal, a great number of modern extensions and broad capabilities of Microsoft .NET Framework. It's ree, simple and powerful IDE. Built-in form designer for rapid development of Windows desktop applications.
 - [Passerine](https://github.com/vrtbl/passerine) - A small extensible programming language designed for concise expression with little code. Passerine is a small, concise, extensible functional scripting language, powered by a VM written in Rust.
+- [Past Forever](https://github.com/connabyss/past-forever) - Write a loop that never ends and get its answer anyway, exactly. Loops run in the 10-adic numbers, where the digits on the right freeze, and each "proved" answer comes with the rule behind it.
 - [PaxScript](https://web.archive.org/web/20120206053059/http://eco148-88394.innterhost.net/paxscript/) - paxScript is an interpreter of 4 object-oriented scripting languages: paxBasic, paxC, paxPascal and paxJavaScript
   - All pax-languages support such concepts of the modern programming as namespaces, nested classes, inheritance, static(shared) members, indexed properties, default parameters, overloaded routines, operator overloading, delegates, exception handling, regular expressions, conditional compilation. If you know VB.NET, C# or Object Pascal, you are already familiar with paxScript. (more...)
   - Cross-language integration. For example, you can use modules written in paxBasic and paxC in your paxPascal scripts and vice versa.
@@ -1184,7 +1185,7 @@ advanced Math functions (lerp, clamp, trig), and full System/IO integration, all
 - [Swallow](https://git.sr.ht/~muqiu_han/swallow) - A minimalist functional programming language
 - [Sylvan](https://sr.ht/~remexre/sylvan/) - A general-purpose programming language that aspires to have support for attribute grammars, managed effects, and efficient pure functional programming.
 <a name="T"></a>
-# T (32):
+# T (33):
 - [T3X](https://t3x.org/t3x/) - T3X is a small, portable, procedural, block-structured, recursive, almost typeless, and to some degree object-oriented programming language. Its syntax is similar to Pascal, its semantics resembles BCPL's.
 - [T3XFORTH](https://t3x.org/t3xforth/index.html) - T3XFORTH is an old-school, plain vanilla FORTH system that is mostly compatible to FORTH-79 with some parts borrowed from FIG FORTH, FORTH-83, and EFORTH, and taking some inspiration from Leo Brodie's (classic, 1983) book, "Starting FORTH". T3XFORTH runs on 8086 processors under DOS on an IBM PC, or stand-alone using the PC BIOS. It can also run on 32-bit Unix systems using a T3XFORTH VM emulator. 
 - [TableM](https://github.com/Tablam/TablaM) - A relational language.
@@ -1215,6 +1216,7 @@ The implementation was designed to be easily portable between Unix-like systems
 - [Topaz](https://topaz.ooo) - A general-purpose programming language with typesetting built in
 - [Toy](https://github.com/0xd34df00d/refinedt/tree/master/toy) - Refinement types + dependent types = ❤️. A Toy proof-of-concept implementation of a language with refinement types that compiles to Idris.
 - [Toy](https://github.com/Ratstail91/Toy) - The Toy programming language interpreter, written in C.
+- [Trawl](https://github.com/connabyss/trawl) - A small stack language for searching for patterns in the integers. Exact whole numbers of any size, loop detection, and a native compiler through C for long searches.
 - [TwinBasic](https://twinbasic.com/) - TwinBasic: a modern, BASIC programming language, aiming for 100% backwards compatibility with existing VB6/VBA projects. A complete replacement development environment offering significant new features and improvements over the VB6 IDE.
 - [Typst](https://github.com/typst/typst) - A new markup-based typesetting system that is powerful and easy to learn.
 - [Tyr](https://gitlab.com/Tyre/tyr) - Tyr is an experimental minimalistic language. It's meant to be both a programming language and a conlang. Programmers should think of it as a speakable programming language. Conlangers should see it as a logical conlang, which can also be used for programming. To achieve this, this language has clear and simple nesting rules based on the words, but no syntax for nesting. You can write sentences without the need of indentation. Any kind of indent is not even allowed. It's still in an early stage and only supports a few math primitives. Many things will probably be changed. I'll only document the current state here.
