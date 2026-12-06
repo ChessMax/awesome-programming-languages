@@ -1064,6 +1064,7 @@ Furthermore you can use the Pizza compiler embedded into other applications.
 - [Qi](https://github.com/AnonymousAAArdvark/qi) - Lightweight and fast programming language designed to be written in Chinese.
 - [Qogo](http://qs.co.nz/Tcl/Qogo/) - This application was developed to teach 5 to 10 year olds the principles of  programming via the venerable "Turtle Graphics" paradigm. It is written in TCL so it runs on all computer platforms.
 It features a full IDE with undo support and interactive construction as well as being able to save newly created commands as new instructions.
+- [Quanta](https://github.com/Quantova/Quanta-Smart-Contract-language) - Smart contract language where reentrancy, overflow, forged auth and front running fail to compile.
 - [Quick Macros]() - Quick Macros - automation software for Windows 7/8/10/11. Some features:
   - User interface automation, launching programs, file management, text processing, custom dialogs, internet functions, web page automation, Excel automation, database/XML/CSV functions, regular expressions, VBScript, C#.
   - Many triggers, including hotkeys, mouse, window, autotext, scheduler, toolbars and menus.
