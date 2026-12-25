@@ -1238,6 +1238,7 @@ readable, so you can focus on problems rather than ceremony.
 - [Vale](https://github.com/ValeLang/Vale) - Vale is the fast, safe, and easy programming language. It uses single ownership with constraint references for memory safety without garbage collection, and an emphasis on modern, readable syntax.
 - [Verona](https://github.com/microsoft/verona) - Project Verona is a research programming language to explore the concept of concurrent ownership. We are providing a new concurrency model that seamlessly integrates ownership.
 - [Verse](https://dev.epicgames.com/documentation/en-us/uefn/verse-language-reference) - Verse is a programming language developed by Epic Games that you can use to create your own gameplay in Unreal Editor for Fortnite, including customizing your devices for Fortnite Creative.
+- [Vex](https://github.com/khalyomede/vex) - A type-safe programming language for humans who like to sleep at night.
 - [Victim](https://github.com/Sekomer/Victim) - Victim is dynamically typed interpreted scripting language written in Haskell. The name is inspired by source code of [malloc](https://code.woboq.org/userspace/glibc/malloc/malloc.c.html#3038).
 - [Vigil](https://github.com/munificent/vigil) - Vigil, the eternal morally vigilant programming language
 - [Vinci](https://github.com/swtwsk/vinci-lang) - A proof-of-concept compiler targeting SPIR-V for a toy ML functional shading language.
