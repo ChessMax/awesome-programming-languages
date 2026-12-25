@@ -1,5 +1,5 @@
 # Awesome programming languages
-The list of **981** programming languages that you might be interested in.
+The list of **982** programming languages that you might be interested in.
 If you like exploring programming languages, or you are making your own programming language,
 then it's place for you. Here you can find interesting programming languages that are not well known or promote your own programming language. Also, it's the place to look for a new ideas and inspiration. Feel free to make a contribution.
 
@@ -1230,7 +1230,7 @@ readable, so you can focus on problems rather than ceremony.
 - [Ur](https://github.com/urweb/urweb) - Ur is a programming language in the tradition of ML and Haskell, but featuring a significantly richer type system. Ur is functional, pure, statically typed, and strict. Ur supports a powerful kind of metaprogramming based on row types.
 - [Ü](https://github.com/Panzerschrek/U-00DC-Sprache) - Experimental programming language that is compilable, statically-typed C++-like language. It is similar to C++ or Rust. Main goal is a safety, but not with cost of verbosity. [C++ killer, Rust killer]
 <a name="V"></a>
-# V (17):
+# V (18):
 - [V](https://github.com/vlang/v) - Simple, fast, safe, compiled language for developing maintainable software. Compiles itself in <1s with zero library dependencies.
 - [V1](https://github.com/mwiedeV1/v1) - V1 is a simple functional interpreter language with syntax from C, PHP and JavaScript. It was developed from the scratch. The focus is on administrative and experimental programming, but it has enhanced benefits like Multithreading, CGI, Web functions and native function calling. The most buildin functions are compatible with PHP, for example fopen().
 - [Val](https://github.com/val-lang/val) - Val is an open source, general-purpose programming language designed around on the concept of (mutable) value semantics. The language aims to be safe and efficient, yet expressive enough to support multiple programming paradigms and implement concurrent algorithms safely and efficiently.
@@ -1240,6 +1240,7 @@ readable, so you can focus on problems rather than ceremony.
 - [Verse](https://dev.epicgames.com/documentation/en-us/uefn/verse-language-reference) - Verse is a programming language developed by Epic Games that you can use to create your own gameplay in Unreal Editor for Fortnite, including customizing your devices for Fortnite Creative.
 - [Victim](https://github.com/Sekomer/Victim) - Victim is dynamically typed interpreted scripting language written in Haskell. The name is inspired by source code of [malloc](https://code.woboq.org/userspace/glibc/malloc/malloc.c.html#3038).
 - [Vigil](https://github.com/munificent/vigil) - Vigil, the eternal morally vigilant programming language
+- [ViLok](https://github.com/sazid63/ViLok) - An experimental English-like programming language implemented in Rust for beginners and AI-assisted coding. The current interpreter supports checked arithmetic, conditions, repetition, text and interactive input; file, network and shell access are disabled.
 - [Vinci](https://github.com/swtwsk/vinci-lang) - A proof-of-concept compiler targeting SPIR-V for a toy ML functional shading language.
 - [Vinegar](https://github.com/catseye/Vinegar) - Vinegar is a semi-concatenative language where every operation can fail.
 - [violet](https://sr.ht/~dannypsnl/violet/) - A programming language, half theorem prover
