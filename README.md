@@ -677,6 +677,7 @@ enables you to:
   - An interactive console for testing code;
   - An interpreter;
   - A native-code compiler producing static executables (incomplete).
+- [Kiro](https://github.com/Darnix-a/kiro) - A Rust-based scripting language for automation and embedding, with Python-style syntax, shell command literals, data pipelines, parallel execution, built-in HTTP and JSON support, and an [interactive playground](https://kr.drnx.dev/).
 - [KiXtart](http://kixtart.org/) - KiXtart is a free-format scripting language and has rich built-in functionality for easy scripting. It supports COM (providing access to ADSI, ADO, WMI, etc) and thus is easily extensible. Since version 4.50 KiXtart comes with inbuild pre-tokenization system for faster loading and smaller scripts and providing some level of intellectual property protection through obfuscation. 4.60 is the first version with com implementation which allows you to use kixtart from any windows application. 4.70 is the latest version
 - [Klaxon](https://github.com/Jackojc/klaxon) - Minimalist RPN language that compiles to x86-64 assembly
 - [klisp](https://klisp.org/) - klisp is an implementation of the Kernel Programming Language, a Scheme-like programming language by John N. Shutt in which all objects are first-class.
