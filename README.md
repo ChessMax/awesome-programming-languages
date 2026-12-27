@@ -1,5 +1,5 @@
 # Awesome programming languages
-The list of **981** programming languages that you might be interested in.
+The list of **982** programming languages that you might be interested in.
 If you like exploring programming languages, or you are making your own programming language,
 then it's place for you. Here you can find interesting programming languages that are not well known or promote your own programming language. Also, it's the place to look for a new ideas and inspiration. Feel free to make a contribution.
 
@@ -450,7 +450,7 @@ FAST programs are written as plain text and then sent thru the FAST compiler. Sm
 - [Fuzion](https://github.com/tokiwa-software/fuzion) - A language with a focus on safety and performance. It unifies concepts found in other programming languages to improve productivity and shall provide tools for performance and correctness.
 - [Fuzuli](http://stdioe.blogspot.com/search/label/fuzuli) - JFuzuli is the JVM implementation of our programming language Fuzuli which is based on LISP syntax and Algol family programming logic. Fuzuli is a modern collaboration of these two separate family of languages.
 <a name="G"></a>
-# G (49):
+# G (50):
 - [G](https://github.com/pouyathe/glang) - A fast, easy syntex, tiny footprint (about 2.4MB) and script language.
 - [GALA](https://github.com/martianoff/gala) - GALA (Go Alternative Language) is a functional programming language that transpiles to Go, adding sealed types, exhaustive pattern matching, immutability by default, monads (Option, Either, Try, Future), and immutable collections. [functional, transpiler, go, pattern-matching]
 - [GALATEA](https://galatea.sourceforge.net/Home.htm) - Glider with Autonomous, Logic-based Agents, TEmporal reasoning and Abduction. GALATEA is software to model and simulate multi-agent systems. It is the product of two lines of research: simulation languages based on Zeigler's theory of simulation and logic-based agents. There is, in GALATEA, a proposal to integrate, in the same simulation platform, conceptual and concrete tools for multi-agent, distributed, interactive, continuous and discrete event simulation. 
@@ -483,7 +483,8 @@ FAST programs are written as plain text and then sent thru the FAST compiler. Sm
 - [GIMI](https://sourceforge.net/projects/gimi/) - This is GIMI, the Graphical Interfaced Multitasking Interpreter. One of the few GUIs made in QuickBASIC featuring multitasking. This one has its own script language for making programs, damm fast SVGA modes, lots of programs, and more!
 - [Giml](https://gitlab.com/gilmi/giml-lang) - A functional programming language with emphasis on structural typing.
 - [GIPSY](https://web.archive.org/web/20121101080515/http://newton.cs.concordia.ca/~gipsy/) - A General Intensional Programming SYstem
-- [Gleam](https://github.com/gleam-lang/gleam) - Gleam is a type safe functional programming language for building scalable concurrent systems. It compiles to Erlang and has straightforward interop with other BEAM languages such as Erlang, Elixir and LFE.
+- [gk](https://github.com/kukrejaagirish/gk) - Minimalist, security-first scripting language with built-in static and runtime taint tracking, capability gates, and a C ABI interop layer (Python 3.10+, MIT, v0.2.0).
+- - [Gleam](https://github.com/gleam-lang/gleam) - Gleam is a type safe functional programming language for building scalable concurrent systems. It compiles to Erlang and has straightforward interop with other BEAM languages such as Erlang, Elixir and LFE.
 - [Glee](http://withglee.com/Frames/GFMain.htm) - The Glee Programming Language is a new vector oriented interpretive computer programming tool. It is inspired by array oriented languages like APL, J, and K. It attempts to deliver many of the useful and powerful features of those languages for manipulating numeric data. Further, it strives to provide new functionality for consistent and powerful manipulation of character data. It is targeted at applications where languages like PERL, Python, and Java have found secure homes. These are all scalar languages so Glee has something new to bring to the party ... vector processing.
 - [Glide](https://github.com/dibsonthis/Glide) - Glide is a statically (and dynamically) typed language designed to make reading and writing data transformations easier. [refinement types]
 - [GLMS](https://github.com/sebbekarlsson/glms) - A scripting language focused on linear algebra, heavily inspired by GLSL and JavaScript. [algebra, shaders]
