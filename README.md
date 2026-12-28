@@ -70,11 +70,11 @@ then it's place for you. Here you can find interesting programming languages tha
 - [Arturo](https://github.com/arturo-lang/arturo) - Arturo is an independently-developed, modern programming language, vaguely related to various other ones - including but not limited to Logo, Rebol, Forth, Ruby, Haskell, D, SmallTalk, Tcl, and Lisp. The language has been designed following some very simple and straightforward principles: a) Code is just a list of words and symbols, b) Words and symbols within a block are interpreted - when needed - according to the context, c) No reserved words or keywords - look for them as hard as you can; there are absolutely none.
 - [ASPL](https://github.com/aspl-lang/aspl) - ASPL is a modern programming language featuring beautiful simplicity, seamless cross-compilation, advanced mobile support, powerful C-interoperability, and so much more. It has been designed to be practical for both beginners and experienced programmers and to help you build better software, quicker.
 - [astro](https://github.com/astrolang/astro) - Astro is a fun programming language designed for safe high-performance applications. It is essentially a statically-typed systems language that
-- [Astry](https://astry.censera.space/) - A compiled systems programming language designed for game development.
   - facilitates rapid prototyping,
   - features high-level abstractions with zero overhead,
   - ensures memory safety without a (tracing) Garbage Collector, and
   - supports data-race-free concurrency.
+- [Astry](https://astry.censera.space/) - A compiled systems programming language designed for game development.
 - [atto](https://github.com/zesterer/atto) - self-hosted functional programming language 
 - [atlantis](https://sr.ht/~yieldsfalsehood/atlantis/) - a system programming language and ecosystem
 - [Atom](https://atomvm.sourceforge.net/) - is a programmable, register based virtual machine for Win32 computers. The program is a text-base console application. The VM can be programmed using a neo-assembler language called Atom Assembler. This document discusses the VM and explains each opcode in Atom Assembler.
