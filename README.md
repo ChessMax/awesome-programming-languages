@@ -1,5 +1,5 @@
 # Awesome programming languages
-The list of **981** programming languages that you might be interested in.
+The list of **982** programming languages that you might be interested in.
 If you like exploring programming languages, or you are making your own programming language,
 then it's place for you. Here you can find interesting programming languages that are not well known or promote your own programming language. Also, it's the place to look for a new ideas and inspiration. Feel free to make a contribution.
 
@@ -325,7 +325,7 @@ then it's place for you. Here you can find interesting programming languages tha
 - [Dylan](https://github.com/dylan-lang/opendylan) - Dylan is a multi-paradigm functional and object-oriented programming language. It is dynamic while providing a programming model designed to support efficient machine code generation, including fine-grained control over dynamic and static behaviors.
 - [Dyon](https://github.com/PistonDevelopers/dyon) - A rusty dynamically typed scripting language.
 <a name="E"></a>
-# E (38):
+# E (39):
 - [E](http://www.erights.org/) - E is an object-capability programming language and platform for writing distributed, secure, and robust software.
 - [Easylang](https://github.com/chkas/easylang) - An easy programming language that runs in the browser. Easylang is a rather minimalistic simple programming language. Because of the clear syntax and semantics it is well suited as a teaching and learning language. Functions for graphic output and mouse input are built into the language. The language is written in C and is open source. Main target platform is the web browser using WASM. However, it also runs natively in Windows and Linux. The one-pass parser and compiler is quite fast. In the Web IDE, each time the Enter key is pressed, the program is parsed and formatted up to the current line.
 - [eC](https://github.com/ecere/ecere-sdk) - An Expressive and Intuitive, C Style Object-Oriented Programming Language. eC comes bundled with the [Ecere SDK](https://ecere.org/), providing a comprehensive API for building apps ranging from games to business, for desktop, mobile and web platforms.
@@ -347,6 +347,7 @@ then it's place for you. Here you can find interesting programming languages tha
 - [Elle](https://github.com/acquitelol/elle) - Elle is a procedural programming language built in Rust which compiles to the QBE backend. It focuses on simplicity and ease of use.
 - [Elm](https://github.com/elm/compiler/) - Elm is a functional language that compiles to JavaScript. It helps you make websites and web apps. It has a strong emphasis on simplicity and quality tooling.
 - [Elvish](https://github.com/elves/elvish) - Elvish is an expressive programming language and a versatile interactive shell, combined into one seamless package. It runs on Linux, BSDs, macOS and Windows.
+- [Elysium](https://elysiumlang.github.io) - One language compiled to native code, the web, Flutter, SwiftUI and Jetpack Compose, with the same output on every target.
 - [EML](https://homepages.inf.ed.ac.uk/dts/eml/) - Extended ML (EML) is a framework for specification and formal development of Standard ML (SML) programs. EML specifications look just like SML programs except that axioms are allowed in signatures and in place of code in structures and functors. Some EML specifications are executable, since SML function definitions are just axioms of a certain special form. This makes EML a "wide-spectrum" language which can be used to express every stage in the development of a SML program from the initial high-level specification to the final program itself and including intermediate stages in which specification and program are intermingled. 
 - [EmojiCode](https://github.com/emojicode/emojicode) - World's only programming language that's bursting with emojis. Emojicode is an open source, high-level, multi-paradigm programming language consisting of emojis. It features Object-Orientation, Optionals, Generics and Closures.
 - [emu](https://sourceforge.net/projects/emulang/) - Emu (The EMbeddable Utility Language) is a clean, fast, flexible and free programming language. It is designed to be embedded into other files, such as text documents, web page etc
