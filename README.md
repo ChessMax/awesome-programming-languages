@@ -114,6 +114,7 @@ then it's place for you. Here you can find interesting programming languages tha
 - [Blech](https://github.com/boschresearch/blech) - Blech is a language for developing reactive, real-time critical embedded software.
 - [BlitzMax](https://github.com/bmx-ng/bmx-ng) - BlitzMax is a fast cross-platform, open-source programming language.
 - [Blue](https://github.com/BlueTechnologies/Blue) - The Blue Programming Language, A powerful, V E R Y Easy to use language, that can compile to eight of your favourite languages. A compiled, dynamically typed, object oriented programming language. Coming in at only 30 keywords, this is an easy to use language with unseen compiler speed. Blue is extremely powerful thanks to it's small, compact, file size. It was written in only 3200 lines of Haxe code.
+- [Blyx](https://www.blyx-lang.space/) - Open-source compiled programming language for numerical computing, machine learning, and native applications with a self-hosted x86-64 compiler, bytecode VM, and WebAssembly playground.
 - [Bob](https://github.com/dbetz/bob) - Bob is a simple object-oriented scripting language. Bob’s syntax is similar to C or C++ but it is dynamically typed and has automatic memory management.
 - [Bob2](https://github.com/dbetz/bob2) - Revised version of Bob derived from the Nuon work at VM Labs
 - [Boba](https://github.com/glossopoeia/boba) - A general purpose statically-typed concatenative programming language. Key features include:
