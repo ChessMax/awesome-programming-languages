@@ -1,5 +1,5 @@
 # Awesome programming languages
-The list of **981** programming languages that you might be interested in.
+The list of **982** programming languages that you might be interested in.
 If you like exploring programming languages, or you are making your own programming language,
 then it's place for you. Here you can find interesting programming languages that are not well known or promote your own programming language. Also, it's the place to look for a new ideas and inspiration. Feel free to make a contribution.
 
@@ -273,7 +273,7 @@ then it's place for you. Here you can find interesting programming languages tha
 - [Céu](https://github.com/ceu-lang/ceu) - Céu is a reactive language that aims to offer a higher-level and safer alternative to C.
 - [C∀](https://github.com/cforall/cforall) - C? (Cforall) is a language design extending ISO C. The purpose of the project is to engineer modern language features into C in an evolutionary rather than revolutionary way. Java is an example of the revolutionary approach of modernizing C/C++, resulting in a new language rather than an extension of its descendents. C++, Fortran 95 and Cobol 9X are examples of the evolutionary approach where modern language features are added and problems fixed within the framework of an existing language.
 <a name="D"></a>
-# D (31):
+# D (32):
 - [D](https://github.com/dlang/dmd) - General-purpose programming language with static typing, systems-level access, and C-like syntax.
 - [Dachs](https://github.com/rhysd/Dachs) - Dachs is a general-purpose programming language designed to be enjoyable, statically-typed and dog-friendly. Dachs is intended to be used for efficient applications and tools development, not for system programming.
 - [Dafny](https://github.com/dafny-lang/dafny) - Dafny is a verification-ready programming language. As you type in your program, Dafny's verifier constantly looks over your shoulder, flags any errors, shows you counterexamples, and congratulates you when your code matches your specifications. When you're done, Dafny can compile your code to C#, Java, JavaScript or Go (more to come!), so it can integrate with your existing workflow.
@@ -288,6 +288,7 @@ then it's place for you. Here you can find interesting programming languages tha
   - modules;
   - concepts; and
   - compiler introspection.
+- [Damn](https://github.com/imstevetran/damn) - One language compiled to native code, the web, Flutter, SwiftUI and Jetpack Compose, with the same output on every target.
 - [Dark](https://github.com/darklang/dark) - Darklang is an integrated language, framework, and editor for building web backends: REST API endpoints, asynchronous background workers, scheduled jobs, and persistent storage. Darklang's framework is tightly coupled to the infrastructure, and as you write code you're able to develop from real incoming requests/traces.
 - [Dark Basic Pro](https://github.com/TheGameCreators/Dark-Basic-Pro) - Dark Basic Pro is an open source BASIC programming language for creating Windows applications and games.
 - [Darklang](https://darklang.com/) - a combined language, editor, and infrastructure to make it easy to build backends and CLIs.
