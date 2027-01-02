@@ -139,8 +139,8 @@ then it's place for you. Here you can find interesting programming languages tha
 - [BQN](https://github.com/mlochbaum/BQN) - An APL-like programming language. Self-hosted!
 - [Bracmat](https://github.com/BartJongejan/Bracmat) - Programming language for symbolic computation with unusual combination of pattern matching features: Tree patterns, associative patterns and expressions embedded in patterns.
 - [Brain](https://brain.sourceforge.net) - Brain is a high-level, purely object-oriented, prototype based scripting language, mostly similar to the Self language.
-- [Brakvo](https://brakvo.pages.dev/landing.html?utm_source=github-awesome) - secure programming language with Spanish and English keywords, created in Juncos, Puerto Rico; free to use, proprietary license. Repository: https://github.com/shaseypr/Brakvo
--  [BRL](https://brl.sourceforge.net) - The Beautiful Report Language. A language designed for server-side WWW-based applications, particularly database applications. It is based on Scheme, which makes the syntax extremely simple yet powerful. This implementation is a Java Servlet using the Kawa Scheme compiler.
+- [Brakvo](https://brakvo.pages.dev/) - Programming language with keywords in Spanish and English, built in Juncos, Puerto Rico. It has its own lexer, parser and interpreter in Go, compiles to native binaries and to WebAssembly for the browser, ships a browser playground, and installs with `npm install brakvo`. Source: https://github.com/shaseypr/Brakvo
+- [BRL](https://brl.sourceforge.net) - The Beautiful Report Language. A language designed for server-side WWW-based applications, particularly database applications. It is based on Scheme, which makes the syntax extremely simple yet powerful. This implementation is a Java Servlet using the Kawa Scheme compiler.
 - [Brython](https://github.com/brython-dev/brython) - A Python 3 implementation for client-side web programming.
 - [Bulfinch](https://github.com/munificent/bulfinch) - Just a little toy language to learn about register-based VMs.
 - [Burro](https://sr.ht/~reesmichael1/burro/) - A digital typesetting language
